@@ -1,0 +1,6 @@
+{
+  "name": "concurrentie-scan",
+  "version": "0.1.0",
+  "description": "Onderzoekt je concurrenten in openbare bronnen (website, prijzen, Google-reviews, vacatures, KvK en hun advertenties) en maakt één rapport (PDF en HTML) met scorekaart, prijstabel en je grootste kansen. Neemt nooit contact op en vult geen formulieren in.",
+  "author": { "name": "Visstick AI", "url": "https://visstick.ai" }
+}

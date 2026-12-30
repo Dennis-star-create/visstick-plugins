@@ -1,0 +1,27 @@
+{
+  "name": "visstick",
+  "owner": {
+    "name": "Visstick AI",
+    "url": "https://visstick.ai"
+  },
+  "metadata": {
+    "description": "Claude-plugins van Visstick AI"
+  },
+  "plugins": [
+    {
+      "name": "inbox-concepten",
+      "source": "./plugins/inbox-concepten",
+      "description": "Leest je nieuwe mail, sorteert hem en zet conceptantwoorden in jouw toon klaar in Gmail of Outlook. Verstuurt nooit zelf."
+    },
+    {
+      "name": "offerte-pitchdeck",
+      "source": "./plugins/offerte-pitchdeck",
+      "description": "Maakt van een klantgesprek een offerte (Word) en een pitchdeck (PowerPoint) in je eigen huisstijl, met prijzen uit je eigen prijslijst. Verstuurt nooit zelf."
+    },
+    {
+      "name": "concurrentie-scan",
+      "source": "./plugins/concurrentie-scan",
+      "description": "Onderzoekt je concurrenten in openbare bronnen en maakt één rapport (PDF en HTML) met scorekaart, reviews, prijzen en je grootste kansen. Neemt nooit contact op."
+    }
+  ]
+}
